@@ -5,7 +5,6 @@ const App = () => {
   const [inputVal, setInputVal] = useState("");
 
   const handleInputChange = (e) => {
-    e.preventDefault();
     setInputVal(e.target.value)
   } 
 

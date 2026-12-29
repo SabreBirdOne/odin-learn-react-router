@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router";
 import Fish from "./Fish";
+import Thurston from "./Thurston";
 
 const Profile = () => {
     const { name } = useParams();
@@ -8,8 +9,9 @@ const Profile = () => {
         <div>
             <h1>Playing with React Router: Profile Page</h1>
             {
-                name.toLowerCase() === "fish" ? (<Fish />) 
-                : <p>Profile doesn't exist</p>
+                name.toLowerCase() === "fish" ? (<Fish />) :
+                name.toLowerCase() === "thurston" ? (<Thurston />) :
+                <p>Profile not found</p>
             }
             <Link to="/">Home Page</Link>
         </div>
