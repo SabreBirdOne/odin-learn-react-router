@@ -6,14 +6,10 @@ const Profile = () => {
     
     return (
         <div>
-            <h1>Playing with React Router</h1>
-            <h2>Profile Page</h2>  
-
-            <p>Enter the profile's name in the URL after /profile to access that profile page (if it exists)</p>  
-            <p>The profile here:</p>
+            <h1>Playing with React Router: Profile Page</h1>
             {
                 name.toLowerCase() === "fish" ? (<Fish />) 
-                : null
+                : <p>Profile doesn't exist</p>
             }
             <Link to="/">Home Page</Link>
         </div>
